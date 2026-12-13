@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('donations', function (Blueprint $table) {
             $table->id();
-            $table->string('order_id', 50)->nullable()->unique()->after('id');
+            $table->string('order_id', 50)->nullable()->unique();
             $table->string('donor_name', 100);
             $table->string('donor_email', 150);
             $table->string('donation_type', 50);
